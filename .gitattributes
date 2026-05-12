@@ -1,0 +1,19 @@
+# Auto-detect text files and normalize line endings to LF in the repository
+* text=auto eol=lf
+
+# Explicitly declare source/header/script files as text with LF
+*.c     text eol=lf
+*.h     text eol=lf
+*.s     text eol=lf
+*.ld    text eol=lf
+*.md    text eol=lf
+*.ioc   text eol=lf
+*.txt   text eol=lf
+
+# Declare binary files to prevent line-ending conversion
+*.a     binary
+*.o     binary
+*.bin   binary
+*.elf   binary
+*.hex   binary
+*.map   binary
